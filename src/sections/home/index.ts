@@ -1,0 +1,9 @@
+export { default as Hero } from "./Hero";
+export { default as Streamline } from "./Streamline";
+export { default as Growth } from "./Growth";
+export { default as Testimonials } from "./Testimonials";
+export { default as Automation } from "./Automation";
+export { default as Pricing } from "./Pricing";
+export { default as Faq } from "./Faq";
+export { default as WorldWide } from "./WorldWide";
+export { default as TimeSheetSystem } from "./TimeSheetSystem";
