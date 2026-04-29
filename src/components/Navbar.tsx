@@ -9,6 +9,7 @@ import { IoCloseOutline } from "react-icons/io5";
 import Image from "next/image";
 import Link from "next/link";
 import clsx from "clsx";
+import { PagePaths } from "@/constants/page-paths"
 
 
 const Navbar = () => {
@@ -107,7 +108,7 @@ const Navbar = () => {
             className="hidden 2xl:flex items-center gap-3">
             <motion.div 
               variants={fadeUp}>
-                <Link href="/login" className="text-dark-blue1 hover:text-primary font-medium font-inter transition-transform duration-300">
+                <Link href={PagePaths.auth.logIn} className="text-dark-blue1 hover:text-primary font-medium font-inter transition-transform duration-300">
                   Sign In
                 </Link>
             </motion.div>
@@ -115,7 +116,7 @@ const Navbar = () => {
             <motion.div 
               variants={slideUp}>
               <Link
-                href="/sign-up"
+                href={PagePaths.auth.signUp}
                 className="relative inline-block px-5 py-2.5 text-base font-inter font-medium tracking-[-0.32px] leading-tight text-primary border-2 border-primary rounded-full overflow-hidden transition-all duration-300 ease-in-out before:content-[''] before:absolute before:inset-0 before:bg-primary before:opacity-0 before:scale-x-0 before:transition-all before:duration-500 before:origin-center before:z-[-1] hover:text-white hover:before:opacity-100 hover:before:scale-x-100 active:scale-90"
               >
                 Sign Up
@@ -181,9 +182,9 @@ const Navbar = () => {
                   initial="hidden"
                   animate="visible"  
                   className="2xl:hidden overflow-hidden mt-4 flex flex-col items-center gap-4">
-                    <motion.div 
+                  <motion.div 
                     variants={zoomInRight}>
-                      <Link href="#" className="text-dark-blue1 hover:text-primary font-medium font-inter transition-transform duration-300">
+                      <Link href={PagePaths.auth.logIn} className="text-dark-blue1 hover:text-primary font-medium font-inter transition-transform duration-300">
                         Sign In
                       </Link>
                   </motion.div>
@@ -191,7 +192,7 @@ const Navbar = () => {
                   <motion.div 
                     variants={slideLeft}>
                     <Link
-                      href="#"
+                      href={PagePaths.auth.signUp}
                       className="relative inline-block px-5 py-2.5 text-base font-inter font-medium tracking-[-0.32px] leading-tight text-primary border-2 border-primary rounded-full overflow-hidden transition-all duration-300 ease-in-out before:content-[''] before:absolute before:inset-0 before:bg-primary before:opacity-0 before:scale-x-0 before:transition-all before:duration-500 before:origin-center before:z-[-1] hover:text-white hover:before:opacity-100 hover:before:scale-x-100 active:scale-90"
                     >
                       Sign Up
